@@ -1,15 +1,15 @@
 cask "openswap" do
-  version "0.4.9"
+  version "0.4.10"
 
   # One single-architecture zip per CPU: uv's Python, and so the frozen app,
   # is built natively on an arm64 and an x86_64 runner.
   on_arm do
-    sha256 "cdb07c37becb5812a348b716a6ba86b79a8e2dad32c71e6293c93f9ee3892ba1"
+    sha256 "8d5275c43318b038db9862bd2fede530c8eb8c39d043dac09ebb703afa2819b3"
 
     url "https://github.com/mar3co/openswap/releases/download/v#{version}/OpenSwap-#{version}-arm64.zip"
   end
   on_intel do
-    sha256 "3c915464dc7ca130871ebba7a200cc562d1b717376d109cd78563a0438c955ce"
+    sha256 "1b019c7c9b12862af2bd3e44141d7a7320787523e7dd700baf0f5ce433386a1f"
 
     url "https://github.com/mar3co/openswap/releases/download/v#{version}/OpenSwap-#{version}-x86_64.zip"
   end
